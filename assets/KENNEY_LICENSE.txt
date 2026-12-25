@@ -1,0 +1,8 @@
+Art, sounds and fonts by Kenney (www.kenney.nl)
+Packs: Puzzle Pack 2, Space Shooter Redux, Pixel Platformer, Digital Audio, Kenney Fonts
+
+License: Creative Commons Zero, CC0
+http://creativecommons.org/publicdomain/zero/1.0/
+
+You may use these in personal, educational and commercial projects.
+Crediting Kenney or www.kenney.nl is nice, but not required.
